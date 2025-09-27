@@ -7,7 +7,18 @@
     "plugins": [
       "expo-router"
     ],
-    "name": "jobs_app",
-    "slug": "jobs_app"
+    "name": "Job Blend",
+    "slug": "jobblend",
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "7bcdff41-3339-4f67-beb7-818f19cd63d7"
+      }
+    },
+    "android": {
+      "package": "com.parth.jobblend"
+    }
   }
 }
